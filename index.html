@@ -234,6 +234,26 @@
             margin-bottom: 2rem;
         }
 
+        .about-me p + p {
+            margin-top: 1rem;
+        }
+
+        .employer-logos {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1.25rem 1.75rem;
+            margin: 0 0 2rem;
+            padding: 1rem 0 0;
+            border-top: 1px solid rgba(45, 52, 54, 0.08);
+        }
+
+        .employer-logos img {
+            height: 28px;
+            width: auto;
+            opacity: 0.78;
+        }
+
         .highlight {
             color: var(--primary-color);
             font-weight: 600;
@@ -492,15 +512,23 @@
                             <img src="assets/hameez-iqbal.jpg" alt="Hameez Iqbal" width="640" height="640" decoding="async">
                         </div>
                         <div class="intro-text">
-                            <h1>Hey!<br>I'm Hameez 👋</h1>
-                            <p class="tagline">AI, risk, product, and civic technology</p>
+                            <h1>Hey, I'm Hameez 👋</h1>
+                            <p class="tagline">Building technology that improves public services.</p>
                         </div>
                     </div>
 
                     <div class="about-me">
-                        <p>
-                            I'm studying <span class="highlight">Computer Science</span> at Toronto Metropolitan University, with minors in Innovation and Cybersecurity. I recently completed co-ops in AI program management at the Government of Canada and IT risk and compliance at Symcor, and I'm building <span class="highlight">Ontario Election Atlas</span>.
-                        </p>
+                        <p>I'm a computer science student, technical program manager and developer based in Toronto, Canada. My work spans artificial intelligence, digital government, cybersecurity and product development.</p>
+                        <p>I've worked on AI adoption at Environment and Climate Change Canada, payment technology at Mastercard, and digital healthcare at Unity Health Toronto.</p>
+                        <p>Currently completing my Honours BSc in Computer Science at Toronto Metropolitan University, graduating in April 2027.</p>
+                    </div>
+
+                    <div class="employer-logos" aria-label="Organizations I have worked with">
+                        <img src="assets/logos/government-of-canada.svg" alt="Government of Canada">
+                        <img src="assets/logos/symcor.svg" alt="Symcor">
+                        <img src="assets/logos/mastercard.svg" alt="Mastercard">
+                        <img src="assets/logos/unity-health.svg" alt="Unity Health Toronto">
+                        <img src="assets/logos/crewscope.svg" alt="Crewscope">
                     </div>
 
                     <div class="interests">
