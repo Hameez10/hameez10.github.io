@@ -63,15 +63,15 @@ User personas considered:
 ## Accessibility Features
 
 1. **Color Contrast**
-   - All text meets WCAG 2.1 AA standards
+   - Body text uses dark gray on a light background
    - Interactive elements have distinct hover states
    - No color-only information conveyance
 
 2. **Navigation**
    - Keyboard accessible navigation
-   - Clear focus indicators
+   - Focus indicators on menu controls and links
    - Consistent navigation structure
-   - Skip-to-main-content functionality
+   - Collapsible menu below 900px
 
 3. **Images and Media**
    - Alt text for all images
@@ -180,8 +180,8 @@ User personas considered:
 
 ### Performance
 1. **Asset Optimization**
-   - Compressed images
-   - Preloaded critical resources
+   - Compressed profile image
+   - Lazy-loaded media embeds
    - Minimal external dependencies
 
 2. **Loading Strategy**
@@ -225,9 +225,9 @@ User personas considered:
    - 300ms transition duration
 
 2. **Focus States**
-   - Visible focus rings
+   - Visible focus rings on navigation controls
    - Keyboard navigation support
-   - Skip links
+   - Escape closes the mobile menu
 
 ## Technical Implementation
 
@@ -339,8 +339,8 @@ root/
 
 7. **Canada Page**
    - Centralized hub for all Canadian civic education games and tools
-   - Features "How a Bill Becomes Law" interactive section with clickable bubbles
-   - Responsive grid layout displaying all 8 games with:
+   - Links to How a Bill Becomes Law and the other civic tools
+   - Responsive grid layout displaying the civic games and tools with:
      - Game icons and titles
      - Descriptive text
      - Direct navigation buttons
