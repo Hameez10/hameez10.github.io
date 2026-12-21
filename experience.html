@@ -411,6 +411,16 @@
             font-size: 1.1rem;
             margin-bottom: 0.5rem;
             font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+
+        .employer-logo {
+            height: 22px;
+            width: auto;
+            flex-shrink: 0;
         }
 
         /* Remove highlighting from experience areas */
@@ -429,20 +439,20 @@
         }
 
         /* Institution name styles */
-        .institution-tmu {
-            background: linear-gradient(45deg, #004c9b, #ffdc00);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
+        .institution-tmu,
+        .institution-glenforest {
             font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .institution-tmu {
+            color: #004c9b;
         }
 
         .institution-glenforest {
-            background: linear-gradient(45deg, #000080, #FFD700);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            font-weight: 600;
+            color: #000080;
         }
     </style>
 </head>
@@ -476,7 +486,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">IT Risk and Compliance Analyst</h3>
-                            <div class="experience-company company-symcor">Symcor · Co-op</div>
+                            <div class="experience-company company-symcor"><img class="employer-logo" src="assets/logos/symcor.svg" alt="">Symcor · Co-op</div>
                             <div class="experience-date">May 2026 - Aug 2026 · 4 mos</div>
                             <div class="experience-location">📍 Mississauga, Ontario, Canada · Hybrid</div>
                             <p class="experience-description">
@@ -496,7 +506,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">AI Technical Program Management</h3>
-                            <div class="experience-company company-government-canada">Government of Canada · Co-op</div>
+                            <div class="experience-company company-government-canada"><img class="employer-logo" src="assets/logos/government-of-canada.svg" alt="">Government of Canada · Co-op</div>
                             <div class="experience-date">Aug 2025 - Apr 2026 · 9 mos</div>
                             <div class="experience-location">📍 Toronto, Ontario, Canada · Hybrid</div>
                             <p class="experience-description">
@@ -517,7 +527,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Software Engineer</h3>
-                            <div class="experience-company company-government-canada">Government of Canada · Co-op</div>
+                            <div class="experience-company company-government-canada"><img class="employer-logo" src="assets/logos/government-of-canada.svg" alt="">Government of Canada · Co-op</div>
                             <div class="experience-date">Jun 2025 - Aug 2025 · 3 mos</div>
                             <div class="experience-location">📍 Toronto, Ontario, Canada · Hybrid</div>
                             <p class="experience-description">
@@ -539,7 +549,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">AI Product Management</h3>
-                            <div class="experience-company company-government-canada">Government of Canada · Co-op</div>
+                            <div class="experience-company company-government-canada"><img class="employer-logo" src="assets/logos/government-of-canada.svg" alt="">Government of Canada · Co-op</div>
                             <div class="experience-date">May 2025 - Jun 2025 · 2 mos</div>
                             <div class="experience-location">📍 Toronto, Ontario, Canada · Hybrid</div>
                             <p class="experience-description">
@@ -558,7 +568,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Software Engineer Intern</h3>
-                            <div class="experience-company company-crewscope">Crewscope</div>
+                            <div class="experience-company company-crewscope"><img class="employer-logo" src="assets/logos/crewscope.svg" alt="">Crewscope</div>
                             <div class="experience-date">Jan 2025 - Apr 2025</div>
                             <div class="experience-location">📍 Toronto, Ontario, Canada · Hybrid</div>
                             <p class="experience-description">
@@ -574,7 +584,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Technical Operations Intern</h3>
-                            <div class="experience-company company-unity-health">St. Michael's Hospital - Unity Health Toronto</div>
+                            <div class="experience-company company-unity-health"><img class="employer-logo" src="assets/logos/unity-health.svg" alt="">St. Michael's Hospital - Unity Health Toronto</div>
                             <div class="experience-date">Dec 2024 - Jan 2025</div>
                             <p class="experience-description">
                                 Developed an understanding of system interconnectivity and infrastructure, supporting asset relationships and optimizing hospital technology operations, leading to improved coordination across departments.
@@ -590,7 +600,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Operating Room Support</h3>
-                            <div class="experience-company company-unity-health">St. Michael's Hospital - Unity Health Toronto</div>
+                            <div class="experience-company company-unity-health"><img class="employer-logo" src="assets/logos/unity-health.svg" alt="">St. Michael's Hospital - Unity Health Toronto</div>
                             <div class="experience-date">Nov 2024 - Dec 2024</div>
                             <p class="experience-description">
                                 Supported Operating Room staff in using the new Electronic Patient Records (EPR) system, including nurses, residents, fellows, surgeons, and other healthcare professionals.
@@ -606,7 +616,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Quality Assurance Intern</h3>
-                            <div class="experience-company company-unity-health">Unity Health Toronto - Project Connect (Go-Live)</div>
+                            <div class="experience-company company-unity-health"><img class="employer-logo" src="assets/logos/unity-health.svg" alt="">Unity Health Toronto - Project Connect (Go-Live)</div>
                             <div class="experience-date">Sep 2024 - Nov 2024</div>
                             <div class="experience-location">📍 Toronto, Ontario, Canada · On-site</div>
                             <p class="experience-description">
@@ -623,7 +633,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Campus Liaison & Data Team Member</h3>
-                            <div class="experience-company company-olp">Ontario Liberal Party</div>
+                            <div class="experience-company company-olp"><img class="employer-logo" src="assets/logos/ontario-liberal.svg" alt="">Ontario Liberal Party</div>
                             <div class="experience-date">Jul 2023 - Dec 2023</div>
                             <p class="experience-description">
                                 Volunteered for Ted Hsu's campaign and supported the Ontario Liberal Party as a campus liaison and data team member. Used Unix and Excel to extract insights from data sets of up to 2 million records, improving workflow and data preparation.
@@ -641,6 +651,7 @@
                         <div class="experience-card">
                             <h3 class="experience-title">Software Engineer Intern</h3>
                             <div class="experience-company">
+                                <img class="employer-logo" src="assets/logos/mastercard.svg" alt="">
                                 <span class="company-mastercard-ethoca">Mastercard</span> - 
                                 <span class="company-mastercard-ethoca ethoca">Ethoca</span>
                             </div>
@@ -672,7 +683,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Computer Science Student</h3>
-                            <div class="institution-tmu">Toronto Metropolitan University</div>
+                            <div class="institution-tmu"><img class="employer-logo" src="assets/logos/tmu.svg" alt="">Toronto Metropolitan University</div>
                             <div class="experience-date">Sep 2022 - Present</div>
                             <p class="experience-description">
                                 Pursuing a Bachelor of Science in Computer Science with a focus on Machine Learning and AI, complemented by minors in Innovation and Cybersecurity.
@@ -684,7 +695,7 @@
                     <div class="timeline-item">
                         <div class="experience-card">
                             <h3 class="experience-title">Secondary School Graduate</h3>
-                            <div class="institution-glenforest">Glenforest Secondary School</div>
+                            <div class="institution-glenforest"><img class="employer-logo" src="assets/logos/glenforest.svg" alt="">Glenforest Secondary School</div>
                             <div class="experience-date">Sep 2018 - Jun 2022</div>
                             <p class="experience-description">
                                 Graduated with honors, demonstrating strong academic performance and leadership in computer science and technology initiatives.
