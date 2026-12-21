@@ -1,4 +1,10 @@
 /* Footer Styles */
+:root {
+    --primary-color: #FF6B6B;
+    --warm-bg: #FFF9F4;
+    --text-light: #636E72;
+}
+
 .footer {
     background: white;
     padding: 3rem 0 1.5rem;
