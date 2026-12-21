@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page not found - Hameez Iqbal</title>
-    <meta name="description" content="The page you requested could not be found on Hameez Iqbal's site.">
+    <title>Page not found | Hameez Iqbal</title>
+    <meta name="description" content="The page you requested could not be found. Return to Hameez Iqbal's homepage, projects, or civic technology tools.">
+    <meta name="robots" content="noindex">
     <link rel="icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="stylesheet" href="styles/navbar.css">
@@ -24,32 +25,66 @@
             background: var(--warm-bg);
             color: var(--text-dark);
             line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
         }
         .container {
             max-width: 720px;
             margin: 0 auto;
             padding: 8rem 1.5rem 3rem;
             text-align: center;
+            flex: 1;
+        }
+        .status {
+            display: inline-block;
+            color: var(--primary-color);
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.75rem;
         }
         h1 { font-size: 2.2rem; margin-bottom: 0.75rem; }
         p { color: var(--text-light); margin-bottom: 1.5rem; }
-        a.home-link {
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+        a.home-link, a.secondary-link {
             display: inline-block;
-            background: var(--primary-color);
-            color: white;
             text-decoration: none;
             padding: 0.8rem 1.4rem;
             border-radius: 999px;
             font-weight: 600;
+        }
+        a.home-link {
+            background: var(--primary-color);
+            color: white;
+        }
+        a.secondary-link {
+            background: white;
+            color: var(--text-dark);
+            border: 1px solid rgba(45, 52, 54, 0.12);
+        }
+        a.home-link:focus-visible,
+        a.secondary-link:focus-visible {
+            outline: 3px solid #2D3436;
+            outline-offset: 3px;
         }
     </style>
 </head>
 <body>
     <div id="navbar-placeholder"></div>
     <div class="container">
+        <p class="status">404</p>
         <h1>Page not found</h1>
-        <p>That URL is not on this site. Head back home to continue browsing.</p>
-        <a class="home-link" href="index.html">Go to homepage</a>
+        <p>That URL is not on this site. You can return home, browse projects, or explore the civic technology tools.</p>
+        <div class="actions">
+            <a class="home-link" href="index.html">Go to homepage</a>
+            <a class="secondary-link" href="projects.html">View projects</a>
+            <a class="secondary-link" href="canada.html">Civic Tech</a>
+        </div>
     </div>
     <div id="footer"></div>
 </body>
