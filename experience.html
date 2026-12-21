@@ -130,7 +130,7 @@
 
         .section-header {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
         }
 
         .section-title {
@@ -149,7 +149,7 @@
         /* Timeline Container and Line */
         .timeline {
             position: relative;
-            max-width: 1600px;
+            max-width: 1100px;
             margin: 0 auto;
         }
 
@@ -161,64 +161,75 @@
             top: 0;
             bottom: 0;
             left: 50%;
-            margin-left: -1.5px;
+            transform: translateX(-50%);
             border-radius: 3px;
+            z-index: 2;
         }
 
-        /* Timeline Items */
+        /* Timeline Items: 75% width so opposite cards overlap the centre by 50% */
         .timeline-item {
-            padding: 10px 40px;
+            padding: 8px 0;
             position: relative;
-            width: 50%;
+            width: 75%;
             box-sizing: border-box;
-            margin-bottom: 2rem;
+            margin-bottom: 1.25rem;
+            z-index: 1;
         }
 
         .timeline-item:nth-child(odd) {
             left: 0;
-            padding-right: 30px;
         }
 
         .timeline-item:nth-child(even) {
-            left: 50%;
-            padding-left: 30px;
+            left: 25%;
         }
 
-        /* Timeline Dots */
+        /* Timeline Dots, centred on the line */
         .timeline-item::after {
             content: '';
             position: absolute;
+            box-sizing: border-box;
             width: 16px;
             height: 16px;
             background-color: white;
             border: 3px solid #004c9b;
             border-radius: 50%;
-            top: 25px;
-            z-index: 1;
-            transition: all 0.3s ease;
+            top: 28px;
+            z-index: 3;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            transform: translateX(-50%);
         }
 
         .timeline-item:hover::after {
             background-color: #004c9b;
-            transform: scale(1.2);
+            transform: translateX(-50%) scale(1.2);
         }
 
         .timeline-item:nth-child(odd)::after {
-            right: -8px;
+            left: 66.666%;
+            right: auto;
         }
 
         .timeline-item:nth-child(even)::after {
-            left: -8px;
+            left: 33.333%;
         }
 
         /* Experience Cards */
         .experience-card {
-            padding: 2rem;
+            padding: 1.5rem 1.6rem;
             background: white;
             border-radius: 20px;
             box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
             position: relative;
             transition: all 0.3s ease;
+        }
+
+        .timeline-item:nth-child(odd) .experience-card {
+            padding-right: calc(33.333% + 1.75rem);
+        }
+
+        .timeline-item:nth-child(even) .experience-card {
+            padding-left: calc(33.333% + 1.75rem);
         }
 
         .experience-card:hover {
@@ -229,35 +240,39 @@
         /* Mobile Responsiveness */
         @media (max-width: 768px) {
             .timeline::after {
-                left: 31px;
+                left: 15px;
+                transform: translateX(-50%);
             }
 
-            .timeline-item {
-                width: 100%;
-                padding-left: 70px;
-                padding-right: 25px;
-            }
-
-            .timeline-item:nth-child(odd) {
-                left: 0;
-                padding-right: 25px;
-            }
-
+            .timeline-item,
+            .timeline-item:nth-child(odd),
             .timeline-item:nth-child(even) {
+                width: 100%;
                 left: 0;
+                padding-left: 40px;
+                padding-right: 0;
             }
 
-            .timeline-item::after {
-                left: 23px !important;
+            .timeline-item:nth-child(odd) .experience-card,
+            .timeline-item:nth-child(even) .experience-card {
+                padding-left: 1.25rem;
+                padding-right: 1.25rem;
             }
 
-            .timeline-item:nth-child(odd)::after {
+            .timeline-item::after,
+            .timeline-item:nth-child(odd)::after,
+            .timeline-item:nth-child(even)::after {
+                left: 15px;
                 right: auto;
-                left: 23px;
+                transform: translateX(-50%);
+            }
+
+            .timeline-item:hover::after {
+                transform: translateX(-50%) scale(1.2);
             }
 
             .experience-section {
-                padding: 2rem;
+                padding: 2rem 1.25rem;
             }
         }
 
