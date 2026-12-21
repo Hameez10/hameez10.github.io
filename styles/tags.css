@@ -412,6 +412,25 @@
     color: rgb(22, 106, 189);
 }
 
+.tag-oracle,
+.tag-plsql {
+    --tag-rgb: 196, 30, 36;
+    background-color: rgba(var(--tag-rgb), 0.1);
+    color: rgb(156, 24, 29);
+}
+
+.tag-apex {
+    --tag-rgb: 196, 30, 36;
+    background-color: rgba(var(--tag-rgb), 0.12);
+    color: rgb(156, 24, 29);
+}
+
+.tag-tkinter {
+    --tag-rgb: 55, 118, 171;
+    background-color: rgba(var(--tag-rgb), 0.1);
+    color: rgb(49, 106, 153);
+}
+
 .tag-event {
     --tag-rgb: 156, 39, 176;
     background-color: rgba(var(--tag-rgb), 0.1);
