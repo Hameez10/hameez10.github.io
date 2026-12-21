@@ -82,13 +82,13 @@
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #FF6B6B;
+    color: #C0392B;
 }
 
 .nav-links a:focus-visible,
 .nav-toggle:focus-visible,
 .nav-brand:focus-visible {
-    outline: 2px solid #FF6B6B;
+    outline: 2px solid #C0392B;
     outline-offset: 3px;
 }
 

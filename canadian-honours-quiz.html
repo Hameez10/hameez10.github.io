@@ -12,7 +12,7 @@
     <script src="js/footer.js" defer></script>
     <style>
         :root {
-            --primary-color: #FF6B6B;
+            --primary-color: #C0392B;
             --accent-color: #4ECDC4;
             --warm-bg: #FFF9F4;
             --text-dark: #2D3436;
@@ -137,7 +137,7 @@
         .option:hover {
             border-color: var(--primary-color);
             transform: translateX(5px);
-            background: rgba(255, 107, 107, 0.05);
+            background: rgba(192, 57, 43, 0.05);
         }
         .option input[type="radio"] {
             margin-right: 0.75rem;
@@ -171,9 +171,9 @@
             color: white;
         }
         .btn-primary:hover:not(:disabled) {
-            background: #ff5252;
+            background: #C0392B;
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+            box-shadow: 0 4px 12px rgba(192, 57, 43, 0.3);
         }
         .btn-secondary {
             background: var(--text-light);
@@ -1329,7 +1329,7 @@
             html += `<p style="margin-bottom: 1rem;">${result.description}</p>`;
             
             if (result.gateReason) {
-                html += `<div style="background: rgba(255, 107, 107, 0.1); border-left: 3px solid var(--primary-color); padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem;">`;
+                html += `<div style="background: rgba(192, 57, 43, 0.1); border-left: 3px solid var(--primary-color); padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem;">`;
                 html += `<strong style="color: var(--primary-color);">Gate note:</strong> <span style="color: var(--text-dark);">${result.gateReason}</span>`;
                 html += `</div>`;
             }
@@ -1896,7 +1896,7 @@
             html += `<p style="margin-bottom: 1rem;">${result.description}</p>`;
             
             if (result.gateReason) {
-                html += `<div style="background: rgba(255, 107, 107, 0.1); border-left: 3px solid var(--primary-color); padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem;">`;
+                html += `<div style="background: rgba(192, 57, 43, 0.1); border-left: 3px solid var(--primary-color); padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem;">`;
                 html += `<strong style="color: var(--primary-color);">Gate note:</strong> <span style="color: var(--text-dark);">${result.gateReason}</span>`;
                 html += `</div>`;
             }
