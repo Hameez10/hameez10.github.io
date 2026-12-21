@@ -10,6 +10,27 @@
     z-index: 1000;
 }
 
+.theme-toggle {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(45, 52, 54, 0.15);
+    background: white;
+    color: #2D3436;
+    border-radius: 999px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid #C0392B;
+    outline-offset: 3px;
+}
+
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
@@ -92,7 +113,18 @@
     outline-offset: 3px;
 }
 
+@media (min-width: 901px) {
+    .nav-container {
+        padding-right: 5.5rem;
+        padding-left: 5.5rem;
+    }
+}
+
 @media (max-width: 900px) {
+    .theme-toggle {
+        right: 4.1rem;
+    }
+
     .nav-container {
         justify-content: space-between;
         padding: 0.65rem 1rem;

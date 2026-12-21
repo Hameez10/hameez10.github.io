@@ -1,0 +1,270 @@
+.theme-toggle {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(45, 52, 54, 0.15);
+    background: white;
+    color: #2D3436;
+    border-radius: 999px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid #C0392B;
+    outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+    .theme-toggle {
+        right: 4.1rem;
+    }
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --warm-bg: #101214;
+    --text-dark: #e8eaed;
+    --text-light: #c5c9d1;
+    --background-color: #1a1e24;
+    --text-color: #e8eaed;
+}
+
+html[data-theme="dark"] body {
+    background: #101214 !important;
+    color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .navbar {
+    background: rgba(18, 20, 24, 0.95) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35) !important;
+}
+
+html[data-theme="dark"] .nav-links a,
+html[data-theme="dark"] .nav-brand {
+    color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .nav-toggle {
+    border-color: rgba(232, 234, 237, 0.2) !important;
+}
+
+html[data-theme="dark"] .nav-toggle span {
+    background: #e8eaed !important;
+}
+
+html[data-theme="dark"] .nav-links {
+    background: rgba(18, 20, 24, 0.98) !important;
+}
+
+html[data-theme="dark"] .nav-links a.active,
+html[data-theme="dark"] .nav-links a:hover {
+    color: #ff8a7a !important;
+}
+
+html[data-theme="dark"] .theme-toggle {
+    background: #1c2128;
+    color: #e8eaed;
+    border-color: rgba(232, 234, 237, 0.2);
+}
+
+html[data-theme="dark"] .footer {
+    background: #181b20 !important;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+html[data-theme="dark"] .footer-section ul li a,
+html[data-theme="dark"] .footer-bottom p,
+html[data-theme="dark"] .section-subtitle,
+html[data-theme="dark"] .experience-date,
+html[data-theme="dark"] .experience-location,
+html[data-theme="dark"] .experience-description,
+html[data-theme="dark"] .subtitle,
+html[data-theme="dark"] .contact-text,
+html[data-theme="dark"] .intro-text,
+html[data-theme="dark"] p,
+html[data-theme="dark"] li {
+    color: #c5c9d1 !important;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .experience-title {
+    color: #f3f4f6 !important;
+}
+
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .game-card,
+html[data-theme="dark"] .news-card,
+html[data-theme="dark"] .news-item,
+html[data-theme="dark"] .media-section,
+html[data-theme="dark"] .instagram-post,
+html[data-theme="dark"] .linkedin-post,
+html[data-theme="dark"] .contact-section,
+html[data-theme="dark"] .contact-method,
+html[data-theme="dark"] .hero-content,
+html[data-theme="dark"] .profile-section,
+html[data-theme="dark"] .connect-section,
+html[data-theme="dark"] .skill-category,
+html[data-theme="dark"] .tech-category,
+html[data-theme="dark"] .content-card,
+html[data-theme="dark"] .quiz-container,
+html[data-theme="dark"] .question,
+html[data-theme="dark"] .results,
+html[data-theme="dark"] .modal-content,
+html[data-theme="dark"] .info-box,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .heraldry-section,
+html[data-theme="dark"] .legislative-process,
+html[data-theme="dark"] .process-bubble,
+html[data-theme="dark"] .calculator,
+html[data-theme="dark"] .bingo-card,
+html[data-theme="dark"] .quote-card,
+html[data-theme="dark"] .form-nav,
+html[data-theme="dark"] .wip-banner,
+html[data-theme="dark"] .coming-soon,
+html[data-theme="dark"] .coming-soon-content,
+html[data-theme="dark"] .cool-box,
+html[data-theme="dark"] .intro-section,
+html[data-theme="dark"] .definitions-section,
+html[data-theme="dark"] .pre-parliament-section,
+html[data-theme="dark"] .step-card,
+html[data-theme="dark"] .detail-panel,
+html[data-theme="dark"] .header-section,
+html[data-theme="dark"] .role-card,
+html[data-theme="dark"] .topic-card,
+html[data-theme="dark"] .game-container,
+html[data-theme="dark"] .score-section,
+html[data-theme="dark"] .feedback-panel,
+html[data-theme="dark"] .explanation-content,
+html[data-theme="dark"] .explanation-modal,
+html[data-theme="dark"] .historical-note,
+html[data-theme="dark"] .search-filters-section,
+html[data-theme="dark"] .drawer,
+html[data-theme="dark"] main {
+    background: #1a1e24 !important;
+    color: #e8eaed !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28) !important;
+}
+
+html[data-theme="dark"] .experience-card,
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .game-card,
+html[data-theme="dark"] .news-card,
+html[data-theme="dark"] .news-item,
+html[data-theme="dark"] .instagram-post,
+html[data-theme="dark"] .contact-method,
+html[data-theme="dark"] .process-bubble {
+    background: #22272f !important;
+}
+
+html[data-theme="dark"] a {
+    color: #ff8a7a;
+}
+
+html[data-theme="dark"] .nav-links a,
+html[data-theme="dark"] .footer a,
+html[data-theme="dark"] .social-link {
+    color: #e8eaed !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] button:not(.theme-toggle):not(.nav-toggle):not(.game-button) {
+    background: #12151a !important;
+    color: #e8eaed !important;
+    border-color: rgba(232, 234, 237, 0.18) !important;
+}
+
+html[data-theme="dark"] .employer-logo,
+html[data-theme="dark"] .employer-logos img {
+    background: #fff;
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+html[data-theme="dark"] .timeline-item::after {
+    box-shadow: 0 0 0 3px #1a1e24;
+}
+
+html[data-theme="dark"] .experience-tags,
+html[data-theme="dark"] .employer-logos {
+    border-top-color: rgba(232, 234, 237, 0.12) !important;
+}
+
+html[data-theme="dark"] .coming-soon-content .description,
+html[data-theme="dark"] .coming-soon-content .subtitle,
+html[data-theme="dark"] .description,
+html[data-theme="dark"] .intro-text,
+html[data-theme="dark"] .project-description,
+html[data-theme="dark"] .project-meta,
+html[data-theme="dark"] .news-excerpt,
+html[data-theme="dark"] .news-source,
+html[data-theme="dark"] .news-date,
+html[data-theme="dark"] .step-description,
+html[data-theme="dark"] .topic-description {
+    color: #d5d8de !important;
+}
+
+html[data-theme="dark"] .interest-tag,
+html[data-theme="dark"] .connect-section .social-link,
+html[data-theme="dark"] a.secondary-link {
+    background: #2a3038 !important;
+    color: #f3f4f6 !important;
+    border-color: rgba(232, 234, 237, 0.16) !important;
+}
+
+html[data-theme="dark"] .footer .social-links li a.social-link {
+    background: #2a3038 !important;
+    color: #f3f4f6 !important;
+}
+
+html[data-theme="dark"] .company-symcor,
+html[data-theme="dark"] .institution-tmu,
+html[data-theme="dark"] .company-pdsb {
+    color: #8cbcff !important;
+}
+
+html[data-theme="dark"] .institution-glenforest,
+html[data-theme="dark"] .company-glenforest {
+    color: #c5d0ff !important;
+    background: none !important;
+    -webkit-text-fill-color: #c5d0ff;
+}
+
+html[data-theme="dark"] .company-tmu {
+    background: none !important;
+    -webkit-text-fill-color: #8cbcff;
+    color: #8cbcff !important;
+}
+
+html[data-theme="dark"] .company-government-canada {
+    color: #ff8a7a !important;
+}
+
+html[data-theme="dark"] .company-olp {
+    color: #ff6b81 !important;
+}
+
+html[data-theme="dark"] .experience-tag,
+html[data-theme="dark"] .tech-tag,
+html[data-theme="dark"] .skill-tag {
+    color: #f4f6f8 !important;
+    background-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html[data-theme="dark"] .interest-tag:hover,
+html[data-theme="dark"] .connect-section .social-link:hover {
+    background: #C0392B !important;
+    color: #ffffff !important;
+}

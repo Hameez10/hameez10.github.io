@@ -107,6 +107,17 @@ function initializeNavbar() {
         navContainer.insertBefore(brand, navContainer.firstChild);
     }
 
+    if (!navbar.querySelector('.theme-toggle')) {
+        const themeToggle = document.createElement('button');
+        themeToggle.className = 'theme-toggle';
+        themeToggle.type = 'button';
+        navbar.appendChild(themeToggle);
+        themeToggle.addEventListener('click', () => {
+            if (window.HameezTheme) window.HameezTheme.toggle();
+        });
+        if (window.HameezTheme) window.HameezTheme.syncToggle();
+    }
+
     if (!navContainer.querySelector('.nav-toggle')) {
         const toggle = document.createElement('button');
         toggle.className = 'nav-toggle';

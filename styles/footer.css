@@ -53,17 +53,28 @@
 }
 
 /* Social Media Links */
-.social-links li a {
-    display: flex;
+.social-links li a,
+.footer .social-links li a.social-link {
+    display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 0;
+    justify-content: flex-start;
+    gap: 0.6rem;
+    min-width: 10.5rem;
+    min-height: 2.75rem;
+    padding: 0.7rem 1.15rem;
+    border-radius: 999px;
+    background: #f3f0ec;
+    color: #2D3436;
+    font-weight: 600;
+    white-space: nowrap;
+    box-sizing: border-box;
 }
 
 .social-icon {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     object-fit: contain;
+    flex-shrink: 0;
 }
 
 .social-link {
@@ -104,7 +115,10 @@
         padding: 0 1rem;
     }
 
-    .social-links li a {
+    .social-links li a,
+    .footer .social-links li a.social-link {
         justify-content: center;
+        width: min(100%, 16rem);
+        margin: 0 auto;
     }
 } 

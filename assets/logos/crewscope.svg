@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Crewscope">
-  <rect width="36" height="36" rx="8" fill="#00B4B4"/>
-  <text x="18" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" height="276" viewBox="0 0 276 276" width="276">
+  <g transform="translate(15.6 .4)">
+    <path d="m930.78 1649.28 899.3-519.22v420.58l-899.3 519.22L5.9 1535.89v-409.95l576.3-332.72L887.43 617v402.51l-708.74 409.18 752.09 434.23v-213.64" style="fill:#45b4ab;fill-opacity:1;fill-rule:evenodd;stroke:none" transform="matrix(.13333 0 0 -.13333 0 276)"/>
+    <path d="M905.22 426.72 5.92 945.93V525.36L905.21 6.13l924.86 533.97v409.95l-576.29 332.72-305.2 176.21v-402.5l708.73-409.18-752.1-434.23v213.64" style="fill:#45b4ab;fill-opacity:1;fill-rule:evenodd;stroke:none" transform="matrix(.13333 0 0 -.13333 0 276)"/>
+  </g>
 </svg>
