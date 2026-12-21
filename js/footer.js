@@ -40,6 +40,9 @@ async function loadFooter() {
                 const target = contentWrapper || document.body;
                 target.insertAdjacentHTML('beforeend', footerHtml);
             }
+
+            const yearEl = document.querySelector('[data-copyright-year]');
+            if (yearEl) yearEl.textContent = String(new Date().getFullYear());
         } else {
             const footerPlaceholder = document.getElementById('footer') || document.getElementById('footer-placeholder');
             const fallback = '<div class="footer-error" style="text-align:center;color:red;padding:1em;">Footer could not be loaded.</div>';
