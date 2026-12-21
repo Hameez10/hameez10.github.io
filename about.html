@@ -247,6 +247,21 @@
             left: 0;
         }
 
+        .currently-list {
+            list-style: none;
+            display: grid;
+            gap: 0.65rem;
+        }
+
+        .currently-list li {
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        .section p + p {
+            margin-top: 1rem;
+        }
+
         @media (max-width: 768px) {
             .profile-header {
                 flex-direction: column;
@@ -330,6 +345,24 @@
                         <h1>About Me</h1>
                         <p>I'm a Computer Science student at Toronto Metropolitan University. I work on AI, product, risk, and civic technology, including public-sector systems and independent election data projects.</p>
                     </div>
+                </div>
+
+                <div class="section">
+                    <h2>Currently</h2>
+                    <ul class="currently-list">
+                        <li>🎓 Completing my final year at TMU</li>
+                        <li>🤖 Working in artificial intelligence and emerging technologies</li>
+                        <li>🏛️ Building interactive Canadian civic education tools</li>
+                        <li>📚 Exploring AI governance and cybersecurity</li>
+                        <li>📍 Based in the Greater Toronto Area</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2>My Story</h2>
+                    <p>My interest in public service started long before my career in technology. In 2022, I ran for school board trustee in Mississauga because I wanted students to have a stronger voice in decisions affecting their education.</p>
+                    <p>That experience shaped how I think about technology today. I became increasingly interested in how governments operate, how public services are delivered, and how technology can make those systems more accessible and effective.</p>
+                    <p>Since then, I've worked across financial technology, healthcare, startups and the federal government, exploring how software and artificial intelligence can address real organizational challenges.</p>
                 </div>
 
                 <div class="section">
