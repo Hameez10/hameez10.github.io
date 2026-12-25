@@ -317,6 +317,47 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        .documentary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .documentary-card {
+            background: var(--warm-bg);
+            padding: 1.5rem;
+            border-radius: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .documentary-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .documentary-card h3 {
+            color: var(--text-dark);
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .documentary-card h3 a {
+            color: inherit;
+            border-bottom: none;
+        }
+
+        .documentary-credit {
+            color: var(--text-light);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .documentary-card .documentary-link {
+            display: inline-block;
+            margin-bottom: 0;
+        }
     </style>
     <link rel="stylesheet" href="styles/theme.css">
 </head>
@@ -502,6 +543,23 @@
                                 <span class="tech-tag tag-security">AI Governance</span>
                             </div>
                         </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Documentaries</h2>
+                    <p>The following documentaries are among those I enjoy, and I hope they may be of interest to you as well.</p>
+                    <div class="documentary-grid">
+                        <article class="documentary-card">
+                            <h3><a href="https://www.youtube.com/watch?v=QO74PtRxNGY" target="_blank" rel="noopener noreferrer">Chivalry and Betrayal: The Hundred Years' War</a></h3>
+                            <p class="documentary-credit">Presented by Dr. Janina Ramirez</p>
+                            <a class="documentary-link" href="https://www.youtube.com/watch?v=QO74PtRxNGY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                        </article>
+                        <article class="documentary-card">
+                            <h3><a href="https://curio.ca/en/catalog/2b02d9e5-10c6-4031-82ec-ee8d84fa5660" target="_blank" rel="noopener noreferrer">War of 1812: Been There, Won That</a></h3>
+                            <p class="documentary-credit">With Peter Keleghan</p>
+                            <a class="documentary-link" href="https://curio.ca/en/catalog/2b02d9e5-10c6-4031-82ec-ee8d84fa5660" target="_blank" rel="noopener noreferrer">Watch on Curio.ca</a>
+                        </article>
                     </div>
                 </div>
             </section>
